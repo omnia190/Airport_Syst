@@ -1,0 +1,15 @@
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\bin\Debug\AirportSystem.exe.config
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\bin\Debug\AirportSystem.exe
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\bin\Debug\AirportSystem.pdb
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.csproj.AssemblyReference.cache
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Form1.resources
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Properties.Resources.resources
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.csproj.GenerateResource.cache
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.csproj.CoreCompileInputs.cache
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.exe
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.pdb
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.exe.config
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Form_Flights.resources
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Form_Main.resources
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Form2.resources
+C:\جامعة\تالتة نظم\الترم التاني\Lab\AirportSystem\AirportSystem\obj\Debug\AirportSystem.Form_Passenger.resources
